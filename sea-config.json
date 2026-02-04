@@ -1,0 +1,5 @@
+{
+	"main": "./main.js",
+	"output": "aniflv-cli",
+	"executable": "path/to/node"
+}
